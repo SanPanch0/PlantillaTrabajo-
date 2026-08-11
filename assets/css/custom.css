@@ -1,0 +1,477 @@
+/* ==========================================================
+   PORTAFOLIO PERSONALIZADO - Zidane Giovany Ramos Cruz
+   custom.css | Personalización de la plantilla Massively (HTML5 UP)
+   ========================================================== */
+
+/* ---------- ANCLAS DE NAVEGACIÓN (invisibles) ---------- */
+.ancla {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 1px;
+  height: 1px;
+}
+
+/* ==========================================================
+   FONDO DEL WRAPPER (reemplaza la imagen demo por un
+   degradado violeta oscuro propio)
+   ========================================================== */
+#wrapper > .bg {
+  background-color: #171430;
+  background-image:
+    radial-gradient(ellipse at 18% 0%, rgba(124, 58, 237, 0.35) 0%, transparent 55%),
+    radial-gradient(ellipse at 85% 100%, rgba(232, 97, 44, 0.20) 0%, transparent 50%),
+    linear-gradient(160deg, #171430 0%, #241a45 60%, #171430 100%);
+  background-size: auto, auto, auto;
+  background-position: center, center, center;
+}
+
+@media screen and (orientation: portrait) {
+  #wrapper > .bg {
+    background-size: auto, auto, auto;
+  }
+}
+
+/* ==========================================================
+   HERO / INTRO PERSONALIZADO
+   ========================================================== */
+#intro {
+  padding-top: 7rem;
+}
+
+#intro .intro__foto {
+  display: block;
+  width: 9.5rem;
+  height: 9.5rem;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 5px solid rgba(255, 255, 255, 0.9);
+  box-shadow: 0 0 2.5rem rgba(124, 58, 237, 0.55);
+  margin: 0 auto 2.25rem auto;
+}
+
+#intro h1 {
+  font-size: 4.25rem;
+  text-transform: uppercase;
+}
+
+#intro h1 .resaltado {
+  color: #7c3aed;
+}
+
+#intro p.intro__texto {
+  max-width: 46rem;
+  margin-left: auto;
+  margin-right: auto;
+  font-style: normal;
+}
+
+#intro .intro__profesion {
+  color: #e8612c;
+  font-family: "Space Grotesk", "Segoe UI", Arial, sans-serif;
+  font-size: 1.35rem;
+  font-weight: 700;
+  letter-spacing: 0.25em;
+  text-transform: uppercase;
+  margin-bottom: 1rem;
+}
+
+#intro .actions {
+  margin-top: 2.5rem;
+}
+
+@media screen and (max-width: 736px) {
+  #intro .actions {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+}
+
+@media screen and (max-width: 480px) {
+  #intro h1 {
+    font-size: 2.6rem;
+  }
+}
+
+@media screen and (max-width: 360px) {
+  #intro h1 {
+    font-size: 2.1rem;
+  }
+
+  #intro .intro__foto {
+    width: 7.5rem;
+    height: 7.5rem;
+  }
+}
+
+/* ==========================================================
+   SECCIONES DENTRO DE #MAIN
+   ========================================================== */
+#main > .post {
+  padding: 6rem 6rem 4rem 6rem;
+}
+
+#main > .post > header.major {
+  margin-bottom: 3.5rem;
+}
+
+@media screen and (max-width: 1280px) {
+  #main > .post {
+    padding: 4rem 4rem 3rem 4rem;
+  }
+}
+
+@media screen and (max-width: 736px) {
+  #main > .post {
+    padding: 2.5rem 2rem 2rem 2rem;
+  }
+}
+
+/* ==========================================================
+   SOBRE MÍ
+   ========================================================== */
+.sobre-mi__inicio {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 3rem;
+  align-items: center;
+  text-align: left;
+  margin-bottom: 3.5rem;
+}
+
+.sobre-mi__foto {
+  width: 13rem;
+  height: 13rem;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 6px solid #e9e2f4;
+  box-shadow: 0 1rem 2.5rem rgba(43, 37, 64, 0.18);
+}
+
+.sobre-mi__inicio p {
+  text-align: justify;
+}
+
+.sobre-mi__grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1.75rem;
+}
+
+.sobre-mi__tarjeta {
+  border: solid 2px #e9e2f4;
+  border-top: 4px solid #7c3aed;
+  padding: 1.75rem 1.5rem;
+  text-align: left;
+  transition: border-color 0.2s ease-in-out, box-shadow 0.2s ease-in-out, transform 0.2s ease-in-out;
+}
+
+.sobre-mi__tarjeta:hover {
+  border-color: #7c3aed;
+  box-shadow: 0 0.9rem 1.8rem rgba(124, 58, 237, 0.16);
+  transform: translateY(-4px);
+}
+
+.sobre-mi__tarjeta h3 {
+  color: #7c3aed;
+  font-size: 1rem;
+  margin-bottom: 0.75rem;
+}
+
+.sobre-mi__tarjeta p {
+  text-align: justify;
+  font-size: 0.95rem;
+}
+
+@media screen and (max-width: 736px) {
+  .sobre-mi__inicio {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+
+  .sobre-mi__foto {
+    margin: 0 auto;
+    width: 11rem;
+    height: 11rem;
+  }
+
+  .sobre-mi__grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ==========================================================
+   HABILIDADES (SECCIÓN NUEVA, no existía en la plantilla)
+   ========================================================== */
+.habilidades__grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1.5rem;
+}
+
+.habilidad {
+  border: solid 2px #e9e2f4;
+  padding: 1.75rem 1.25rem;
+  text-align: center;
+  transition: border-color 0.2s ease-in-out, box-shadow 0.2s ease-in-out, transform 0.2s ease-in-out;
+}
+
+.habilidad:hover {
+  border-color: #7c3aed;
+  box-shadow: 0 0.9rem 1.8rem rgba(124, 58, 237, 0.16);
+  transform: translateY(-5px);
+}
+
+.habilidad__icono {
+  display: inline-block;
+  font-size: 2.25rem;
+  color: #7c3aed;
+  margin-bottom: 1rem;
+}
+
+.habilidad h3 {
+  font-size: 0.95rem;
+  margin-bottom: 0.5rem;
+}
+
+.habilidad p {
+  font-size: 0.85rem;
+  text-align: center;
+  color: #6f6482;
+}
+
+@media screen and (max-width: 980px) {
+  .habilidades__grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media screen and (max-width: 480px) {
+  .habilidades__grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ==========================================================
+   PROYECTOS
+   ========================================================== */
+.proyectos__grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 2.25rem;
+  margin-top: 3rem;
+}
+
+.tarjeta-proyecto {
+  display: flex;
+  flex-direction: column;
+  border: solid 2px #e9e2f4;
+  text-align: center;
+  transition: border-color 0.2s ease-in-out, box-shadow 0.2s ease-in-out, transform 0.2s ease-in-out;
+}
+
+.tarjeta-proyecto:hover {
+  border-color: #7c3aed;
+  box-shadow: 0 1.1rem 2.2rem rgba(124, 58, 237, 0.18);
+  transform: translateY(-5px);
+}
+
+.tarjeta-proyecto__imagen {
+  display: block;
+  width: 100%;
+  height: 210px;
+  object-fit: cover;
+}
+
+.tarjeta-proyecto__cuerpo {
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+  padding: 1.75rem 1.5rem 2rem 1.5rem;
+}
+
+.tarjeta-proyecto__cuerpo h3 {
+  margin-bottom: 0.75rem;
+}
+
+.tarjeta-proyecto__descripcion {
+  flex-grow: 1;
+  font-size: 0.95rem;
+  text-align: center;
+}
+
+.tarjeta-proyecto__tecnologias {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.5rem;
+  margin: 1rem 0 1.75rem;
+}
+
+.tech {
+  border: solid 2px #e9e2f4;
+  font-family: "Space Grotesk", "Segoe UI", Arial, sans-serif;
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.075em;
+  line-height: 2.2;
+  padding: 0 0.8rem;
+  text-transform: uppercase;
+  color: #6f6482;
+}
+
+.tarjeta-proyecto__enlace.button {
+  box-shadow: none;
+  background-color: #7c3aed;
+  color: #ffffff !important;
+}
+
+.tarjeta-proyecto__enlace.button:hover {
+  background-color: #6d28d9;
+  color: #ffffff !important;
+}
+
+@media screen and (max-width: 980px) {
+  .proyectos__grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ==========================================================
+   CONTACTO - TÍTULO DE SECCIÓN
+   ========================================================== */
+#footer .contacto__titulo {
+  text-align: center;
+  margin-bottom: 2.5rem;
+}
+
+#footer .contacto__titulo h2 {
+  color: #2b2540;
+}
+
+#footer .contacto__titulo p {
+  color: #6f6482;
+  text-align: center;
+  max-width: 40rem;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* ==========================================================
+   CONTACTO - FORMULARIO (validación + estados)
+   ========================================================== */
+#footer input[type="submit"].primary {
+  background-color: #7c3aed;
+}
+
+#footer input[type="submit"].primary:hover {
+  background-color: #6d28d9;
+}
+
+#footer .field.invalido input,
+#footer .field.invalido textarea {
+  border-color: #b3261e !important;
+}
+
+.form-error {
+  display: none;
+  margin: 0.5rem 0 0 0;
+  font-size: 0.85rem;
+  font-style: normal;
+  color: #b3261e;
+  text-align: left;
+}
+
+.form-error.visible {
+  display: block;
+}
+
+.form-success {
+  display: none;
+  margin: 1.25rem 0 0 0;
+  padding: 0.9rem 1.25rem;
+  border: solid 2px #2f9e44;
+  background-color: rgba(47, 158, 68, 0.08);
+  color: #2f7d34;
+  font-size: 0.95rem;
+  font-weight: 700;
+  text-align: center;
+}
+
+.form-success.visible {
+  display: block;
+}
+
+/* ==========================================================
+   BOTÓN VOLVER ARRIBA
+   ========================================================== */
+#boton-arriba {
+  position: fixed;
+  right: 1.5rem;
+  bottom: 1.5rem;
+  z-index: 9999;
+  width: 3.25rem;
+  height: 3.25rem;
+  line-height: 3.25rem;
+  padding: 0;
+  border-radius: 50%;
+  background-color: #7c3aed;
+  box-shadow: none;
+  color: #ffffff !important;
+  font-size: 1.1rem;
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(12px);
+  transition: opacity 0.3s ease, transform 0.3s ease, visibility 0.3s, background-color 0.2s ease-in-out;
+}
+
+#boton-arriba:hover {
+  background-color: #6d28d9;
+  color: #ffffff !important;
+}
+
+#boton-arriba.visible {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+}
+
+@media screen and (max-width: 480px) {
+  #boton-arriba {
+    right: 1rem;
+    bottom: 1rem;
+    width: 2.9rem;
+    height: 2.9rem;
+    line-height: 2.9rem;
+  }
+}
+
+/* ==========================================================
+   ANIMACIONES AL HACER SCROLL
+   ========================================================== */
+html.js .reveal {
+  opacity: 0;
+  transform: translateY(28px);
+  transition: opacity 0.7s ease, transform 0.7s ease;
+}
+
+html.js .reveal.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* ==========================================================
+   ACCESIBILIDAD / MOVIMIENTO REDUCIDO
+   ========================================================== */
+@media (prefers-reduced-motion: reduce) {
+  html.js .reveal {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+
+  #boton-arriba {
+    transition: none;
+  }
+}

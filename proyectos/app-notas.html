@@ -1,0 +1,178 @@
+<!DOCTYPE HTML>
+<!--
+  Portafolio personal de Zidane Giovany Ramos Cruz
+  Página de detalle: App de Notas en JavaScript
+-->
+<html lang="es">
+
+<head>
+  <title>App de Notas en JavaScript | Zidane Giovany Ramos Cruz</title>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
+  <meta name="description" content="App de Notas en JavaScript: aplicación de toma de notas que guarda la información en el navegador mediante localStorage." />
+  <meta name="author" content="Zidane Giovany Ramos Cruz" />
+  <link rel="stylesheet" href="../assets/css/main.css" />
+  <link rel="stylesheet" href="../assets/css/custom.css" />
+  <noscript><link rel="stylesheet" href="../assets/css/noscript.css" /></noscript>
+</head>
+
+<body class="is-preload">
+
+  <!-- Wrapper -->
+  <div id="wrapper" class="fade-in">
+
+    <!-- Header -->
+    <header id="header">
+      <a href="../index.html" class="logo">Zidane Ramos</a>
+    </header>
+
+    <!-- Nav -->
+    <nav id="nav">
+      <ul class="links">
+        <li><a href="../index.html#inicio">Inicio</a></li>
+        <li><a href="../index.html#sobre-mi">Sobre m&iacute;</a></li>
+        <li><a href="../index.html#habilidades">Habilidades</a></li>
+        <li class="active"><a href="../index.html#proyectos">Proyectos</a></li>
+        <li><a href="../index.html#contacto">Contacto</a></li>
+      </ul>
+      <ul class="icons">
+        <!-- REEMPLAZAR CON INFORMACIÓN PERSONAL: reemplaza "tu-usuario" por tu URL real de GitHub -->
+        <li><a href="https://github.com/tu-usuario" target="_blank" rel="noopener noreferrer" class="icon brands fa-github"><span class="label">GitHub</span></a></li>
+        <li><a href="mailto:021101465e@uandina.edu.pe" class="icon solid fa-envelope"><span class="label">Correo</span></a></li>
+      </ul>
+    </nav>
+
+    <!-- Main -->
+    <div id="main">
+
+      <!-- Post -->
+      <section class="post">
+        <header class="major reveal">
+          <span class="date">Proyecto acad&eacute;mico</span>
+          <h1>App de Notas<br />
+          en JavaScript</h1>
+          <p>
+            Aplicaci&oacute;n de toma de notas que guarda la informaci&oacute;n en el navegador mediante
+            localStorage, permitiendo crear, editar y eliminar notas.
+          </p>
+        </header>
+
+        <!-- REEMPLAZAR CON INFORMACIÓN PERSONAL: reemplaza esta imagen por capturas reales de tu proyecto -->
+        <div class="image main"><img src="../assets/images/app de notas.png" alt="Representación visual de la App de Notas en JavaScript" /></div>
+
+        <p>
+          La App de Notas es una aplicaci&oacute;n sencilla de productividad que permite guardar notas en el
+          navegador del usuario. Al utilizar <code>localStorage</code>, la informaci&oacute;n permanece
+          disponible incluso despu&eacute;s de cerrar o recargar la p&aacute;gina.
+        </p>
+
+        <h3>Funcionalidades principales</h3>
+        <ul>
+          <li>Crear nuevas notas.</li>
+          <li>Editar notas existentes.</li>
+          <li>Eliminar notas.</li>
+          <li>Persistencia de datos en el navegador mediante <code>localStorage</code>.</li>
+        </ul>
+
+        <!-- REEMPLAZAR CON INFORMACIÓN PERSONAL: agrega aquí más detalles reales del proyecto (contexto, capturas, repositorio, demo) -->
+
+        <div class="tarjeta-proyecto__tecnologias">
+          <span class="tech">HTML5</span>
+          <span class="tech">CSS3</span>
+          <span class="tech">JavaScript</span>
+          <span class="tech">localStorage</span>
+        </div>
+
+        <ul class="actions special">
+          <li><a href="../index.html#proyectos" class="button primary">Volver a proyectos</a></li>
+        </ul>
+      </section>
+
+    </div>
+
+    <!-- Footer -->
+    <footer id="footer">
+      <section>
+        <div class="contacto__titulo">
+          <h2>&iquest;Hablemos?</h2>
+          <p>Si quieres comentarme algo o colaborar en un proyecto, escr&iacute;beme mediante el formulario o por mis redes.</p>
+        </div>
+
+        <form id="formulario-contacto" novalidate>
+          <div class="fields">
+            <div class="field half">
+              <label for="campo-nombre">Nombre</label>
+              <input type="text" name="nombre" id="campo-nombre" placeholder="Escribe tu nombre" autocomplete="name" />
+              <p class="form-error" id="error-nombre" role="alert"></p>
+            </div>
+            <div class="field half">
+              <label for="campo-correo">Correo electr&oacute;nico</label>
+              <input type="email" name="correo" id="campo-correo" placeholder="tucorreo@ejemplo.com" autocomplete="email" />
+              <p class="form-error" id="error-correo" role="alert"></p>
+            </div>
+            <div class="field">
+              <label for="campo-asunto">Asunto</label>
+              <input type="text" name="asunto" id="campo-asunto" placeholder="Motivo del mensaje" />
+              <p class="form-error" id="error-asunto" role="alert"></p>
+            </div>
+            <div class="field">
+              <label for="campo-mensaje">Mensaje</label>
+              <textarea name="mensaje" id="campo-mensaje" rows="5" placeholder="Escribe tu mensaje aqu&iacute;"></textarea>
+              <p class="form-error" id="error-mensaje" role="alert"></p>
+            </div>
+          </div>
+          <ul class="actions">
+            <li><input type="submit" value="Enviar mensaje" class="primary" /></li>
+          </ul>
+          <p class="form-success" id="mensaje-exito" role="status">
+            &iexcl;Formulario validado correctamente! Gracias por escribirme, te responder&eacute; pronto.
+          </p>
+        </form>
+      </section>
+
+      <section class="split contact">
+        <section>
+          <h3>Correo</h3>
+          <p><a href="mailto:021101465e@uandina.edu.pe">021101465e@uandina.edu.pe</a></p>
+        </section>
+        <section>
+          <h3>GitHub</h3>
+          <!-- REEMPLAZAR CON INFORMACIÓN PERSONAL: reemplaza "tu-usuario" por tu URL real de GitHub -->
+          <p><a href="https://github.com/tu-usuario" target="_blank" rel="noopener noreferrer">github.com/tu-usuario</a></p>
+        </section>
+        <section>
+          <h3>Social</h3>
+          <ul class="icons alt">
+            <li><a href="https://github.com/tu-usuario" target="_blank" rel="noopener noreferrer" class="icon brands alt fa-github"><span class="label">GitHub</span></a></li>
+            <li><a href="mailto:021101465e@uandina.edu.pe" class="icon solid alt fa-envelope"><span class="label">Correo</span></a></li>
+          </ul>
+        </section>
+      </section>
+    </footer>
+
+    <!-- Copyright -->
+    <div id="copyright">
+      <ul>
+        <li>&copy; <span id="anio-actual">2026</span> Zidane Giovany Ramos Cruz. Todos los derechos reservados.</li>
+        <li>Plantilla: <a href="https://html5up.net">Massively</a> por <a href="https://html5up.net">HTML5 UP</a></li>
+      </ul>
+    </div>
+
+  </div>
+
+  <!-- Botón volver arriba -->
+  <button id="boton-arriba" class="icon solid fa-arrow-up" aria-label="Volver arriba"></button>
+
+  <!-- Scripts -->
+  <script src="../assets/js/jquery.min.js"></script>
+  <script src="../assets/js/jquery.scrollex.min.js"></script>
+  <script src="../assets/js/jquery.scrolly.min.js"></script>
+  <script src="../assets/js/browser.min.js"></script>
+  <script src="../assets/js/breakpoints.min.js"></script>
+  <script src="../assets/js/util.js"></script>
+  <script src="../assets/js/main.js"></script>
+  <script src="../assets/js/script.js"></script>
+
+</body>
+
+</html>
